@@ -1,0 +1,66 @@
+{
+  "users": [
+    {
+      "UserId": 1,
+      "UserName": "admin",
+      "Password": "9d233ef6e257c422deb656298eb51271$c85d18ed8c94695584a1e14efdc641c893b5b194458e08dba4923658f87b07abec4b7e0ac39fd1bdf7f74345478ba128c4a14f02148bb35ee1f7cd07049c4c56"
+    },
+    {
+      "UserId": 2,
+      "UserName": "paul",
+      "Password": "db033188373e9bb9a548272aa8781905$99d28fb0f84b668ad4be6e160db183363863d50c9fb8b47f2b16d8de80d18104442339a4179fb0e0ce2fe47b89e7d7394980b750184b4001d51e2ce270a291e2"
+    }
+  ],
+  "packages": [
+    {
+      "Package_id": 2,
+      "Package_name": "Special",
+      "fee_charged": 3500
+    },
+    {
+      "Package_id": 3,
+      "Package_name": "VIP",
+      "fee_charged": 9000
+    },
+    {
+      "Package_id": 4,
+      "Package_name": "vbenzi",
+      "fee_charged": 2000
+    },
+    {
+      "Package_id": 5,
+      "Package_name": "toyota",
+      "fee_charged": 3994
+    }
+  ],
+  "vehicles": [
+    {
+      "Vehicle_id": 1,
+      "license_plate": "RAA22A",
+      "vehicle_type": "Private",
+      "vehicle_size": "medium",
+      "owner_name": "paul",
+      "owner_phone": "078002344",
+      "package_id": 3
+    },
+    {
+      "Vehicle_id": 2,
+      "license_plate": "ARDD22S",
+      "vehicle_type": "Private",
+      "vehicle_size": "big/long",
+      "owner_name": "Fils",
+      "owner_phone": "07845762740",
+      "package_id": 3
+    }
+  ],
+  "payments": [
+    {
+      "payment_id": 1,
+      "license_plate": "RAA22A",
+      "vehicle_id": 1,
+      "package_id": 3,
+      "amount": 12000,
+      "payment_date": "2026-05-09"
+    }
+  ]
+}
